@@ -1,0 +1,15 @@
+
+expense.db
+expense_backup.db
+*.db
+app_backup.py
+app_backup_before_login.py
+__pycache__/
+.venv/
+.env
+.streamlit/secrets.toml
+.DS_Store
+.vscode/
+app_old.py
+main.py
+setup_user.py
